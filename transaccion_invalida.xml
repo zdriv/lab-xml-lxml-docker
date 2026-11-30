@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<transaccion>
+  <id>ABC123</id>              <!-- Error: se esperaba xs:integer -->
+  <fecha>31/10/2026</fecha>     <!-- Error: formato de fecha inválido -->
+  <monto>mil quinientos</monto> <!-- Error: se esperaba xs:decimal -->
+  <moneda>PEN</moneda>
+  <estado>APROBADA</estado>
+</transaccion>
